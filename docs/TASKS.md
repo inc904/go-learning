@@ -1,0 +1,127 @@
+# 当前学习任务
+
+> 更新时间：2026-07-08
+
+## 当前 lesson
+
+- Topic：开始学习 Go
+- Goal：先建立语言基础，再进入 Web 开发
+- Status：已完成计划制定，`001-hello-world` 已创建并验证运行成功
+
+## 本周目标
+
+本周只做一件事：完成 Go 语言入门启动。
+
+具体包括：
+
+1. 安装并验证 Go 环境
+2. 创建 `examples/`、`projects/`、`notes/` 基础目录
+3. 完成 `001-hello-world`
+4. 完成变量、函数、流程控制 3 个基础示例
+5. 写第一篇学习总结
+
+当前进度：
+
+- 已确认 Go 环境可用：`go version go1.25.4 windows/amd64`
+- 已创建目录说明文件
+- 已完成 `examples/001-hello-world/`
+- 已完成第一篇主题笔记 `notes/001-hello-world.md`
+
+## 最近两周任务拆分
+
+### 第 1 周
+
+1. 环境安装
+   - 安装 Go
+   - 确认 `go version`
+   - 了解 `go run` 和 `go build`
+2. 最小程序
+   - 编写 Hello World
+   - 理解 `package main` 和 `func main()`
+3. 基础语法
+   - 变量与常量
+   - `if`
+   - `for`
+   - 函数与多返回值
+
+本周输出：
+
+- `examples/001-hello-world/`
+- `examples/002-variable/`
+- `examples/003-function/`
+- `examples/004-control-flow/`
+- 一篇学习笔记
+
+### 第 2 周
+
+1. 数据结构
+   - slice
+   - map
+   - struct
+2. Go 代码组织
+   - package
+   - module
+3. 基础理解
+   - 指针
+   - 方法
+   - error
+
+本周输出：
+
+- `examples/005-slice/`
+- `examples/006-map/`
+- `examples/007-struct/`
+- `examples/008-pointer/`
+- 一个小练习：学生管理 CLI
+
+## 每日建议节奏
+
+每次学习按这个顺序进行：
+
+1. 先理解概念和它解决的问题
+2. 再和前端知识做对比
+3. 再写最小代码
+4. 再做一个小改动验证自己理解
+5. 最后写 5 分钟总结
+
+## 练习要求
+
+每个示例都回答这 4 个问题：
+
+1. 这个例子在学什么？
+2. 它和 JavaScript / TypeScript 最大差别是什么？
+3. 如果我改一个变量或参数，结果会怎样？
+4. 这个知识点未来会在哪种后端场景里出现？
+
+## 当前不做的事情
+
+- 先不学 Gin
+- 先不接数据库
+- 先不做登录接口
+- 先不引入 Redis
+- 先不讨论复杂架构
+
+## 自检清单
+
+当你准备进入下一阶段前，先确认自己能否做到：
+
+- 能从头写出 Hello World
+- 能解释为什么 Go 只有 `for` 没有 `while`
+- 能写带返回值的函数
+- 能看懂 `slice` 和 `map` 的基本用法
+- 能解释 `struct` 的作用
+- 能理解什么情况下需要指针
+
+## 下一步
+
+最合适的立即行动是：
+
+1. 完成 `001-hello-world` 里的 3 个小练习
+2. 进入 `002-variable`
+3. 补一条你自己的学习观察到 `notes/001-hello-world.md`
+
+## 建议的 Git 提交
+
+初始化 Git 后可使用：
+
+`docs(tasks): add initial go learning tasks`
