@@ -31,6 +31,8 @@
 - 增加第十一个学习笔记 `notes/011-module.md`
 - 增加第十二个示例 `012-error`
 - 增加第十二篇学习笔记 `notes/012-error.md`
+- 增加第十三个示例 `013-interface-intro`
+- 增加第十三篇学习笔记 `notes/013-interface-intro.md`
 
 ### Verified
 

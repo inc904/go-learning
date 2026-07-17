@@ -18,6 +18,7 @@
 - 开始学习 Go 的包组织 `package`
 - 开始学习 Go 的模块组织 `module`
 - 开始学习 Go 的显式错误处理 `error`
+- 开始学习 Go 的接口入门 `interface`
 
 ### What code I wrote
 
@@ -59,6 +60,9 @@
 - `examples/012-error/main.go`
 - `examples/012-error/README.md`
 - `notes/012-error.md`
+- `examples/013-interface-intro/main.go`
+- `examples/013-interface-intro/README.md`
+- `notes/013-interface-intro.md`
 
 ### What problems appeared
 
@@ -93,3 +97,4 @@
 - 第十个 package 基础示例
 - 第十一个 module 基础示例
 - 第十二个 error 基础示例
+- 第十三个 interface 入门示例
