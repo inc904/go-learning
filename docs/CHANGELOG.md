@@ -6,7 +6,10 @@
 
 - 初始化 Go 学习计划文档
 - 增加阶段路线图与当前任务清单
+- 增加阶段知识复盘文档 `docs/KNOWLEDGE.md`
+- 增加问题回看文档 `docs/QUESTIONS.md`
 - 创建 `examples/`、`projects/`、`notes/` 目录说明文件
+- 增加 CLI 综合练习说明 `projects/student-manager-cli/README.md`
 - 增加第一个示例 `001-hello-world`
 - 增加第一篇学习笔记 `notes/001-hello-world.md`
 - 增加第二个示例 `002-variable`

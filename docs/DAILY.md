@@ -19,6 +19,8 @@
 - 开始学习 Go 的模块组织 `module`
 - 开始学习 Go 的显式错误处理 `error`
 - 开始学习 Go 的接口入门 `interface`
+- 完成了 `004` 到 `013` 的阶段复盘
+- 开始设计第一个 CLI 综合练习
 
 ### What code I wrote
 
@@ -63,6 +65,9 @@
 - `examples/013-interface-intro/main.go`
 - `examples/013-interface-intro/README.md`
 - `notes/013-interface-intro.md`
+- `docs/KNOWLEDGE.md`
+- `docs/QUESTIONS.md`
+- `projects/student-manager-cli/README.md`
 
 ### What problems appeared
 
@@ -75,6 +80,7 @@
 - 函数与多返回值
 - `if` 和 `for`
 - 004 到 013 的阶段复盘
+- Student Manager CLI 的实现顺序
 
 ### Reflection
 
@@ -98,3 +104,5 @@
 - 第十一个 module 基础示例
 - 第十二个 error 基础示例
 - 第十三个 interface 入门示例
+- 阶段复盘文档
+- CLI 综合练习说明

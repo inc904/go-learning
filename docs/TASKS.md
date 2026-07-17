@@ -4,9 +4,9 @@
 
 ## 当前 lesson
 
-- Topic：013-interface-intro
-- Goal：建立 Go interface 是“行为约束”而不是“结构声明”的初步理解
-- Status：`013-interface-intro` 已创建；Go 工具链已修复，可继续练习与复盘
+- Topic：基础阶段复盘 + Student Manager CLI 练习准备
+- Goal：把 `004` 到 `013` 的知识点串起来，并进入第一个综合练习
+- Status：阶段复盘已完成，CLI 练习说明已创建
 
 ## 本周目标
 
@@ -50,6 +50,8 @@
 - 已完成第十二篇主题笔记 `notes/012-error.md`
 - 已创建 `examples/013-interface-intro/`
 - 已完成第十三篇主题笔记 `notes/013-interface-intro.md`
+- 已完成 `004` 到 `013` 的阶段知识复盘
+- 已创建 `projects/student-manager-cli/README.md`
 
 ## 最近两周任务拆分
 
@@ -140,22 +142,12 @@
 
 最合适的立即行动是：
 
-1. 完成 `002-variable` 里的 3 个小练习
-2. 完成 `003-function` 里的 3 个小练习
-3. 完成 `004-control-flow` 里的 3 个小练习
-4. 完成 `005-slice` 里的 3 个小练习
-5. 完成 `006-map` 里的 3 个小练习
-6. 完成 `007-struct` 里的 3 个小练习
-7. 完成 `008-pointer` 里的 3 个小练习
-8. 完成 `009-method` 里的 3 个小练习
-9. 完成 `010-package` 里的 3 个小练习
-10. 完成 `011-module` 里的 3 个小练习
-11. 完成 `012-error` 里的 3 个小练习
-12. 完成 `013-interface-intro` 里的 3 个小练习
-13. 开始做 004 到 013 的阶段复盘
-14. 准备一个小型 CLI 综合练习
-15. 补一条你自己的学习观察到 `notes/013-interface-intro.md`
+1. 阅读 `docs/KNOWLEDGE.md`，完成这轮基础阶段复盘
+2. 优先补做 `005-slice`、`007-struct`、`012-error` 的小练习
+3. 开始搭 `projects/student-manager-cli/` 的项目骨架
+4. 先做内存版学生管理，不接数据库
+5. 把你自己的阶段感受补到 `docs/QUESTIONS.md`
 
 ## 建议的 Git 提交
 
-`docs(learning): update task status after go toolchain repair`
+`docs(learning): add stage review and cli exercise plan`
