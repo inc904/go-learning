@@ -23,6 +23,8 @@
 - 增加第七篇学习笔记 `notes/007-struct.md`
 - 增加第八个示例 `008-pointer`
 - 增加第八篇学习笔记 `notes/008-pointer.md`
+- 增加第九个示例 `009-method`
+- 增加第九篇学习笔记 `notes/009-method.md`
 
 ### Verified
 

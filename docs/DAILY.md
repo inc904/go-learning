@@ -14,6 +14,7 @@
 - 开始学习 Go 的键值结构 `map`
 - 开始学习 Go 的结构体 `struct`
 - 开始学习 Go 的指针基础 `pointer`
+- 开始学习 Go 的方法 `method`
 
 ### What code I wrote
 
@@ -41,6 +42,9 @@
 - `examples/008-pointer/main.go`
 - `examples/008-pointer/README.md`
 - `notes/008-pointer.md`
+- `examples/009-method/main.go`
+- `examples/009-method/README.md`
+- `notes/009-method.md`
 
 ### What problems appeared
 
@@ -71,3 +75,4 @@
 - 第六个 map 基础示例
 - 第七个 struct 基础示例
 - 第八个 pointer 基础示例
+- 第九个 method 基础示例
