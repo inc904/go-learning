@@ -22,3 +22,4 @@
 - `009-method.md`
 - `010-package.md`
 - `011-module.md`
+- `012-error.md`

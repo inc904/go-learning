@@ -4,9 +4,9 @@
 
 ## 当前 lesson
 
-- Topic：011-module
-- Goal：理解 Go 中 module、go.mod 和导入路径的关系
-- Status：`011-module` 已创建；运行验证暂时受本机 Go 工具链问题影响
+- Topic：012-error
+- Goal：理解 Go 中 error 返回、判断和处理的基本方式
+- Status：`012-error` 已创建；运行验证暂时受本机 Go 工具链问题影响
 
 ## 本周目标
 
@@ -46,6 +46,8 @@
 - 已完成第十篇主题笔记 `notes/010-package.md`
 - 已创建 `examples/011-module/`
 - 已完成第十一篇主题笔记 `notes/011-module.md`
+- 已创建 `examples/012-error/`
+- 已完成第十二篇主题笔记 `notes/012-error.md`
 
 ## 最近两周任务拆分
 
@@ -146,8 +148,9 @@
 8. 完成 `009-method` 里的 3 个小练习
 9. 完成 `010-package` 里的 3 个小练习
 10. 完成 `011-module` 里的 3 个小练习
-11. 进入 `012-error`
-12. 补一条你自己的学习观察到 `notes/011-module.md`
+11. 完成 `012-error` 里的 3 个小练习
+12. 进入 `013-interface-intro`
+13. 补一条你自己的学习观察到 `notes/012-error.md`
 
 ## 建议的 Git 提交
 

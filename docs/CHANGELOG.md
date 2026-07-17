@@ -29,6 +29,8 @@
 - 增加第十篇学习笔记 `notes/010-package.md`
 - 增加第十一个示例 `011-module`
 - 增加第十一个学习笔记 `notes/011-module.md`
+- 增加第十二个示例 `012-error`
+- 增加第十二篇学习笔记 `notes/012-error.md`
 
 ### Verified
 

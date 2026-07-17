@@ -17,6 +17,7 @@
 - 开始学习 Go 的方法 `method`
 - 开始学习 Go 的包组织 `package`
 - 开始学习 Go 的模块组织 `module`
+- 开始学习 Go 的显式错误处理 `error`
 
 ### What code I wrote
 
@@ -55,6 +56,9 @@
 - `examples/011-module/lessoninfo/info.go`
 - `examples/011-module/README.md`
 - `notes/011-module.md`
+- `examples/012-error/main.go`
+- `examples/012-error/README.md`
+- `notes/012-error.md`
 
 ### What problems appeared
 
@@ -88,3 +92,4 @@
 - 第九个 method 基础示例
 - 第十个 package 基础示例
 - 第十一个 module 基础示例
+- 第十二个 error 基础示例
