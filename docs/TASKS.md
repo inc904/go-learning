@@ -4,9 +4,9 @@
 
 ## 当前 lesson
 
-- Topic：005-slice
-- Goal：理解 Go 中切片的创建、追加、遍历和截取
-- Status：`005-slice` 已创建；运行验证暂时受本机 Go 工具链问题影响
+- Topic：006-map
+- Goal：理解 Go 中 map 的创建、读取、删除和存在性判断
+- Status：`006-map` 已创建；运行验证暂时受本机 Go 工具链问题影响
 
 ## 本周目标
 
@@ -34,6 +34,8 @@
 - 已完成第四篇主题笔记 `notes/004-control-flow.md`
 - 已创建 `examples/005-slice/`
 - 已完成第五篇主题笔记 `notes/005-slice.md`
+- 已创建 `examples/006-map/`
+- 已完成第六篇主题笔记 `notes/006-map.md`
 
 ## 最近两周任务拆分
 
@@ -128,8 +130,9 @@
 2. 完成 `003-function` 里的 3 个小练习
 3. 完成 `004-control-flow` 里的 3 个小练习
 4. 完成 `005-slice` 里的 3 个小练习
-5. 进入 `006-map`
-6. 补一条你自己的学习观察到 `notes/005-slice.md`
+5. 完成 `006-map` 里的 3 个小练习
+6. 进入 `007-struct`
+7. 补一条你自己的学习观察到 `notes/006-map.md`
 
 ## 建议的 Git 提交
 

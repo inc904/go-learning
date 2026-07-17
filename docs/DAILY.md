@@ -11,6 +11,7 @@
 - 开始学习 Go 的函数、参数、返回值和多返回值
 - 开始学习 Go 的控制流：`if`、`for`、`switch`
 - 开始学习 Go 的切片 `slice`
+- 开始学习 Go 的键值结构 `map`
 
 ### What code I wrote
 
@@ -29,6 +30,9 @@
 - `examples/005-slice/main.go`
 - `examples/005-slice/README.md`
 - `notes/005-slice.md`
+- `examples/006-map/main.go`
+- `examples/006-map/README.md`
+- `notes/006-map.md`
 
 ### What problems appeared
 
@@ -56,3 +60,4 @@
 - 第三个函数基础示例
 - 第四个控制流基础示例
 - 第五个切片基础示例
+- 第六个 map 基础示例

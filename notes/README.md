@@ -16,3 +16,4 @@
 - `003-function.md`
 - `004-control-flow.md`
 - `005-slice.md`
+- `006-map.md`
