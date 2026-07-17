@@ -36,9 +36,7 @@
 
 ### Verified
 
-- 本地 Go 环境可用：`go1.25.4`
+- 本地 Go 环境可用：`go1.26.5`
 - `examples/001-hello-world/main.go` 可正常运行
-
-### Blocked
-
-- 当前环境下 `go list fmt` 与 `go run` 失败，显示标准库 `fmt` 无法被正确识别
+- 用户终端已验证 `go list fmt` 正常，Go 标准库可被正确识别
+- 用户终端已验证 `go run` 可正常运行示例程序

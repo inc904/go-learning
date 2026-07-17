@@ -66,15 +66,15 @@
 
 ### What problems appeared
 
-- 当前仓库还不是 Git 仓库，暂时不能记录提交历史
 - 其他基础示例还没有开始，需要继续推进变量、函数和流程控制
-- 当前 Go 工具链无法正确识别标准库，`go run` 和 `go list fmt` 都报错，需要单独排查环境
+- Go 工具链一度无法正确识别标准库，后续已通过重新安装系统级 Go 解决
 
 ### What to review tomorrow
 
 - 变量与常量
 - 函数与多返回值
 - `if` 和 `for`
+- 004 到 013 的阶段复盘
 
 ### Reflection
 

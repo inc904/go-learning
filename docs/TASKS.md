@@ -6,7 +6,7 @@
 
 - Topic：013-interface-intro
 - Goal：建立 Go interface 是“行为约束”而不是“结构声明”的初步理解
-- Status：`013-interface-intro` 已创建；运行验证暂时受本机 Go 工具链问题影响
+- Status：`013-interface-intro` 已创建；Go 工具链已修复，可继续练习与复盘
 
 ## 本周目标
 
@@ -22,7 +22,7 @@
 
 当前进度：
 
-- 已确认 Go 环境可用：`go version go1.25.4 windows/amd64`
+- 已确认 Go 环境可用：`go version go1.26.5 windows/amd64`
 - 已创建目录说明文件
 - 已完成 `examples/001-hello-world/`
 - 已完成第一篇主题笔记 `notes/001-hello-world.md`
@@ -158,6 +158,4 @@
 
 ## 建议的 Git 提交
 
-初始化 Git 后可使用：
-
-`docs(tasks): add initial go learning tasks`
+`docs(learning): update task status after go toolchain repair`
