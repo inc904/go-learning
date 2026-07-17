@@ -1,12 +1,12 @@
 # 当前学习任务
 
-> 更新时间：2026-07-08
+> 更新时间：2026-07-17
 
 ## 当前 lesson
 
-- Topic：开始学习 Go
-- Goal：先建立语言基础，再进入 Web 开发
-- Status：已完成计划制定，`001-hello-world` 已创建并验证运行成功
+- Topic：003-function
+- Goal：理解 Go 中函数的参数、返回值和多返回值
+- Status：`003-function` 已创建；代码已完成，但运行验证被本机 Go 工具链问题阻塞
 
 ## 本周目标
 
@@ -26,6 +26,10 @@
 - 已创建目录说明文件
 - 已完成 `examples/001-hello-world/`
 - 已完成第一篇主题笔记 `notes/001-hello-world.md`
+- 已创建 `examples/002-variable/`
+- 已完成第二篇主题笔记 `notes/002-variable.md`
+- 已创建 `examples/003-function/`
+- 已完成第三篇主题笔记 `notes/003-function.md`
 
 ## 最近两周任务拆分
 
@@ -116,9 +120,10 @@
 
 最合适的立即行动是：
 
-1. 完成 `001-hello-world` 里的 3 个小练习
-2. 进入 `002-variable`
-3. 补一条你自己的学习观察到 `notes/001-hello-world.md`
+1. 完成 `002-variable` 里的 3 个小练习
+2. 完成 `003-function` 里的 3 个小练习
+3. 进入 `004-control-flow`
+4. 补一条你自己的学习观察到 `notes/003-function.md`
 
 ## 建议的 Git 提交
 

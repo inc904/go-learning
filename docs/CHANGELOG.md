@@ -1,6 +1,6 @@
 # Changelog
 
-## 2026-07-08
+## 2026-07-17
 
 ### Added
 
@@ -9,8 +9,16 @@
 - 创建 `examples/`、`projects/`、`notes/` 目录说明文件
 - 增加第一个示例 `001-hello-world`
 - 增加第一篇学习笔记 `notes/001-hello-world.md`
+- 增加第二个示例 `002-variable`
+- 增加第二篇学习笔记 `notes/002-variable.md`
+- 增加第三个示例 `003-function`
+- 增加第三篇学习笔记 `notes/003-function.md`
 
 ### Verified
 
 - 本地 Go 环境可用：`go1.25.4`
 - `examples/001-hello-world/main.go` 可正常运行
+
+### Blocked
+
+- 当前环境下 `go list fmt` 与 `go run` 失败，显示标准库 `fmt` 无法被正确识别

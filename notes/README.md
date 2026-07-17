@@ -12,3 +12,5 @@
 当前笔记：
 
 - `001-hello-world.md`
+- `002-variable.md`
+- `003-function.md`

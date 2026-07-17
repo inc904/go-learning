@@ -1,23 +1,32 @@
 # Daily Learning Log
 
-## 2026-07-08
+## 2026-07-17
 
 ### What I learned
 
 - 明确了 Go 学习的启动路线
 - 跑通了第一个 Go 程序 `Hello, Go!`
 - 初步理解了 `package main`、`func main()` 和 `fmt.Println`
+- 开始学习 Go 变量、常量和类型推断
+- 开始学习 Go 的函数、参数、返回值和多返回值
 
 ### What code I wrote
 
 - `examples/001-hello-world/main.go`
 - `examples/001-hello-world/README.md`
 - `notes/001-hello-world.md`
+- `examples/002-variable/main.go`
+- `examples/002-variable/README.md`
+- `notes/002-variable.md`
+- `examples/003-function/main.go`
+- `examples/003-function/README.md`
+- `notes/003-function.md`
 
 ### What problems appeared
 
 - 当前仓库还不是 Git 仓库，暂时不能记录提交历史
 - 其他基础示例还没有开始，需要继续推进变量、函数和流程控制
+- 当前 Go 工具链无法正确识别标准库，`go run` 和 `go list fmt` 都报错，需要单独排查环境
 
 ### What to review tomorrow
 
@@ -35,3 +44,5 @@
 - 目录结构
 - 第一个可运行示例
 - 第一篇学习笔记
+- 第二个变量基础示例
+- 第三个函数基础示例
