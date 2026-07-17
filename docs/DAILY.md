@@ -12,6 +12,7 @@
 - 开始学习 Go 的控制流：`if`、`for`、`switch`
 - 开始学习 Go 的切片 `slice`
 - 开始学习 Go 的键值结构 `map`
+- 开始学习 Go 的结构体 `struct`
 
 ### What code I wrote
 
@@ -33,6 +34,9 @@
 - `examples/006-map/main.go`
 - `examples/006-map/README.md`
 - `notes/006-map.md`
+- `examples/007-struct/main.go`
+- `examples/007-struct/README.md`
+- `notes/007-struct.md`
 
 ### What problems appeared
 
@@ -61,3 +65,4 @@
 - 第四个控制流基础示例
 - 第五个切片基础示例
 - 第六个 map 基础示例
+- 第七个 struct 基础示例

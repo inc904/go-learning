@@ -19,6 +19,8 @@
 - 增加第五篇学习笔记 `notes/005-slice.md`
 - 增加第六个示例 `006-map`
 - 增加第六篇学习笔记 `notes/006-map.md`
+- 增加第七个示例 `007-struct`
+- 增加第七篇学习笔记 `notes/007-struct.md`
 
 ### Verified
 
