@@ -21,3 +21,4 @@
 - `008-pointer.md`
 - `009-method.md`
 - `010-package.md`
+- `011-module.md`

@@ -16,6 +16,7 @@
 - 开始学习 Go 的指针基础 `pointer`
 - 开始学习 Go 的方法 `method`
 - 开始学习 Go 的包组织 `package`
+- 开始学习 Go 的模块组织 `module`
 
 ### What code I wrote
 
@@ -50,6 +51,10 @@
 - `examples/010-package/profile/user.go`
 - `examples/010-package/README.md`
 - `notes/010-package.md`
+- `examples/011-module/main.go`
+- `examples/011-module/lessoninfo/info.go`
+- `examples/011-module/README.md`
+- `notes/011-module.md`
 
 ### What problems appeared
 
@@ -82,3 +87,4 @@
 - 第八个 pointer 基础示例
 - 第九个 method 基础示例
 - 第十个 package 基础示例
+- 第十一个 module 基础示例
