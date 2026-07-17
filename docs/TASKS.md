@@ -4,9 +4,9 @@
 
 ## 当前 lesson
 
-- Topic：003-function
-- Goal：理解 Go 中函数的参数、返回值和多返回值
-- Status：`003-function` 已创建；代码已完成，但运行验证被本机 Go 工具链问题阻塞
+- Topic：004-control-flow
+- Goal：理解 Go 中 `if`、`for`、`switch` 的基本用法
+- Status：`004-control-flow` 已创建；运行验证暂时受本机 Go 工具链问题影响
 
 ## 本周目标
 
@@ -30,6 +30,8 @@
 - 已完成第二篇主题笔记 `notes/002-variable.md`
 - 已创建 `examples/003-function/`
 - 已完成第三篇主题笔记 `notes/003-function.md`
+- 已创建 `examples/004-control-flow/`
+- 已完成第四篇主题笔记 `notes/004-control-flow.md`
 
 ## 最近两周任务拆分
 
@@ -122,8 +124,9 @@
 
 1. 完成 `002-variable` 里的 3 个小练习
 2. 完成 `003-function` 里的 3 个小练习
-3. 进入 `004-control-flow`
-4. 补一条你自己的学习观察到 `notes/003-function.md`
+3. 完成 `004-control-flow` 里的 3 个小练习
+4. 进入 `005-slice`
+5. 补一条你自己的学习观察到 `notes/004-control-flow.md`
 
 ## 建议的 Git 提交
 

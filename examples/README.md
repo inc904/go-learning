@@ -14,3 +14,4 @@
 - `001-hello-world`：Go 的最小可运行程序
 - `002-variable`：变量、常量和类型推断
 - `003-function`：函数、参数、返回值和多返回值
+- `004-control-flow`：`if`、`for`、`switch` 的基本控制流程

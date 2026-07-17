@@ -14,3 +14,4 @@
 - `001-hello-world.md`
 - `002-variable.md`
 - `003-function.md`
+- `004-control-flow.md`

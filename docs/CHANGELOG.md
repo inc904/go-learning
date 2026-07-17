@@ -13,6 +13,8 @@
 - 增加第二篇学习笔记 `notes/002-variable.md`
 - 增加第三个示例 `003-function`
 - 增加第三篇学习笔记 `notes/003-function.md`
+- 增加第四个示例 `004-control-flow`
+- 增加第四篇学习笔记 `notes/004-control-flow.md`
 
 ### Verified
 
