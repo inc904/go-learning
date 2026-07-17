@@ -10,6 +10,7 @@
 - 开始学习 Go 变量、常量和类型推断
 - 开始学习 Go 的函数、参数、返回值和多返回值
 - 开始学习 Go 的控制流：`if`、`for`、`switch`
+- 开始学习 Go 的切片 `slice`
 
 ### What code I wrote
 
@@ -25,6 +26,9 @@
 - `examples/004-control-flow/main.go`
 - `examples/004-control-flow/README.md`
 - `notes/004-control-flow.md`
+- `examples/005-slice/main.go`
+- `examples/005-slice/README.md`
+- `notes/005-slice.md`
 
 ### What problems appeared
 
@@ -51,3 +55,4 @@
 - 第二个变量基础示例
 - 第三个函数基础示例
 - 第四个控制流基础示例
+- 第五个切片基础示例

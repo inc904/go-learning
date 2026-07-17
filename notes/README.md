@@ -15,3 +15,4 @@
 - `002-variable.md`
 - `003-function.md`
 - `004-control-flow.md`
+- `005-slice.md`

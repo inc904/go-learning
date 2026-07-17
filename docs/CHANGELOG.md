@@ -15,6 +15,8 @@
 - 增加第三篇学习笔记 `notes/003-function.md`
 - 增加第四个示例 `004-control-flow`
 - 增加第四篇学习笔记 `notes/004-control-flow.md`
+- 增加第五个示例 `005-slice`
+- 增加第五篇学习笔记 `notes/005-slice.md`
 
 ### Verified
 

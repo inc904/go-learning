@@ -4,9 +4,9 @@
 
 ## 当前 lesson
 
-- Topic：004-control-flow
-- Goal：理解 Go 中 `if`、`for`、`switch` 的基本用法
-- Status：`004-control-flow` 已创建；运行验证暂时受本机 Go 工具链问题影响
+- Topic：005-slice
+- Goal：理解 Go 中切片的创建、追加、遍历和截取
+- Status：`005-slice` 已创建；运行验证暂时受本机 Go 工具链问题影响
 
 ## 本周目标
 
@@ -32,6 +32,8 @@
 - 已完成第三篇主题笔记 `notes/003-function.md`
 - 已创建 `examples/004-control-flow/`
 - 已完成第四篇主题笔记 `notes/004-control-flow.md`
+- 已创建 `examples/005-slice/`
+- 已完成第五篇主题笔记 `notes/005-slice.md`
 
 ## 最近两周任务拆分
 
@@ -125,8 +127,9 @@
 1. 完成 `002-variable` 里的 3 个小练习
 2. 完成 `003-function` 里的 3 个小练习
 3. 完成 `004-control-flow` 里的 3 个小练习
-4. 进入 `005-slice`
-5. 补一条你自己的学习观察到 `notes/004-control-flow.md`
+4. 完成 `005-slice` 里的 3 个小练习
+5. 进入 `006-map`
+6. 补一条你自己的学习观察到 `notes/005-slice.md`
 
 ## 建议的 Git 提交
 
