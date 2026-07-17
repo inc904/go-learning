@@ -15,6 +15,7 @@
 - 开始学习 Go 的结构体 `struct`
 - 开始学习 Go 的指针基础 `pointer`
 - 开始学习 Go 的方法 `method`
+- 开始学习 Go 的包组织 `package`
 
 ### What code I wrote
 
@@ -45,6 +46,10 @@
 - `examples/009-method/main.go`
 - `examples/009-method/README.md`
 - `notes/009-method.md`
+- `examples/010-package/main.go`
+- `examples/010-package/profile/user.go`
+- `examples/010-package/README.md`
+- `notes/010-package.md`
 
 ### What problems appeared
 
@@ -76,3 +81,4 @@
 - 第七个 struct 基础示例
 - 第八个 pointer 基础示例
 - 第九个 method 基础示例
+- 第十个 package 基础示例

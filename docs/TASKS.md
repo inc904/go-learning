@@ -4,9 +4,9 @@
 
 ## 当前 lesson
 
-- Topic：009-method
-- Goal：理解 Go 中方法、接收者和值/指针接收者的基本区别
-- Status：`009-method` 已创建；运行验证暂时受本机 Go 工具链问题影响
+- Topic：010-package
+- Goal：理解 Go 中包的拆分、导入和职责边界
+- Status：`010-package` 已创建；运行验证暂时受本机 Go 工具链问题影响
 
 ## 本周目标
 
@@ -42,6 +42,8 @@
 - 已完成第八篇主题笔记 `notes/008-pointer.md`
 - 已创建 `examples/009-method/`
 - 已完成第九篇主题笔记 `notes/009-method.md`
+- 已创建 `examples/010-package/`
+- 已完成第十篇主题笔记 `notes/010-package.md`
 
 ## 最近两周任务拆分
 
@@ -140,8 +142,9 @@
 6. 完成 `007-struct` 里的 3 个小练习
 7. 完成 `008-pointer` 里的 3 个小练习
 8. 完成 `009-method` 里的 3 个小练习
-9. 进入 `010-package`
-10. 补一条你自己的学习观察到 `notes/009-method.md`
+9. 完成 `010-package` 里的 3 个小练习
+10. 进入 `011-module`
+11. 补一条你自己的学习观察到 `notes/010-package.md`
 
 ## 建议的 Git 提交
 

@@ -20,3 +20,4 @@
 - `007-struct.md`
 - `008-pointer.md`
 - `009-method.md`
+- `010-package.md`

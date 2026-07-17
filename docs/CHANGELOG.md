@@ -25,6 +25,8 @@
 - 增加第八篇学习笔记 `notes/008-pointer.md`
 - 增加第九个示例 `009-method`
 - 增加第九篇学习笔记 `notes/009-method.md`
+- 增加第十个示例 `010-package`
+- 增加第十篇学习笔记 `notes/010-package.md`
 
 ### Verified
 
