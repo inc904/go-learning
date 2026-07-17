@@ -21,6 +21,8 @@
 - 增加第六篇学习笔记 `notes/006-map.md`
 - 增加第七个示例 `007-struct`
 - 增加第七篇学习笔记 `notes/007-struct.md`
+- 增加第八个示例 `008-pointer`
+- 增加第八篇学习笔记 `notes/008-pointer.md`
 
 ### Verified
 

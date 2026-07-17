@@ -18,3 +18,4 @@
 - `005-slice.md`
 - `006-map.md`
 - `007-struct.md`
+- `008-pointer.md`

@@ -4,9 +4,9 @@
 
 ## 当前 lesson
 
-- Topic：007-struct
-- Goal：理解 Go 中 struct 的定义、初始化和字段访问
-- Status：`007-struct` 已创建；运行验证暂时受本机 Go 工具链问题影响
+- Topic：008-pointer
+- Goal：理解 Go 中指针、取地址和通过引用修改值的基本方式
+- Status：`008-pointer` 已创建；运行验证暂时受本机 Go 工具链问题影响
 
 ## 本周目标
 
@@ -38,6 +38,8 @@
 - 已完成第六篇主题笔记 `notes/006-map.md`
 - 已创建 `examples/007-struct/`
 - 已完成第七篇主题笔记 `notes/007-struct.md`
+- 已创建 `examples/008-pointer/`
+- 已完成第八篇主题笔记 `notes/008-pointer.md`
 
 ## 最近两周任务拆分
 
@@ -134,8 +136,9 @@
 4. 完成 `005-slice` 里的 3 个小练习
 5. 完成 `006-map` 里的 3 个小练习
 6. 完成 `007-struct` 里的 3 个小练习
-7. 进入 `008-pointer`
-8. 补一条你自己的学习观察到 `notes/007-struct.md`
+7. 完成 `008-pointer` 里的 3 个小练习
+8. 进入 `009-method`
+9. 补一条你自己的学习观察到 `notes/008-pointer.md`
 
 ## 建议的 Git 提交
 

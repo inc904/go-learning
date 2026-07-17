@@ -13,6 +13,7 @@
 - 开始学习 Go 的切片 `slice`
 - 开始学习 Go 的键值结构 `map`
 - 开始学习 Go 的结构体 `struct`
+- 开始学习 Go 的指针基础 `pointer`
 
 ### What code I wrote
 
@@ -37,6 +38,9 @@
 - `examples/007-struct/main.go`
 - `examples/007-struct/README.md`
 - `notes/007-struct.md`
+- `examples/008-pointer/main.go`
+- `examples/008-pointer/README.md`
+- `notes/008-pointer.md`
 
 ### What problems appeared
 
@@ -66,3 +70,4 @@
 - 第五个切片基础示例
 - 第六个 map 基础示例
 - 第七个 struct 基础示例
+- 第八个 pointer 基础示例
